@@ -26,6 +26,15 @@ window.config = {
     prefetch: 25,
   },
   showErrorDetails: 'always', // 'always', 'dev', 'production'
+  // Expertise (radiology report) API endpoint.
+  // The expertise panel fetches data for the current study using its AccessionNumber.
+  // Supports two URL patterns:
+  //   1. Path pattern: '/api/expertise/{AccessionNumber}' - GET request to constructed URL
+  //   2. Fixed URL: '/api/expertise' - POST request with JSON body { AccessionNumber: "..." }
+  expertise_host: '/api/expertise/{AccessionNumber}',
+  // PACS Document server configuration (for serving PDF documents from PACS)
+  pacs_document_host: '152.42.173.210',
+  pacs_document_port: 8585,
   // filterQueryParam: false,
   // Defines multi-monitor layouts
   multimonitor: [

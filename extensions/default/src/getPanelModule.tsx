@@ -1,5 +1,5 @@
 import React from 'react';
-import { WrappedPanelStudyBrowser } from './Panels';
+import { WrappedPanelStudyBrowser, ExpertisePanel } from './Panels';
 import i18n from 'i18next';
 
 // TODO:
@@ -22,6 +22,13 @@ function getPanelModule({ commandsManager, extensionManager, servicesManager }) 
           servicesManager={servicesManager}
         />
       ),
+    },
+    {
+      name: 'expertise',
+      iconName: 'tab-patient-info',
+      iconLabel: 'Expertise',
+      label: 'Expertise',
+      component: ExpertisePanel,
     },
   ];
 }
