@@ -3,7 +3,15 @@
 window.config = {
   name: 'config/default.js',
   routerBasename: null,
-  // whiteLabeling: {},
+  whiteLabeling: {
+    createLogoComponentFn: function (React) {
+      return React.createElement('img', {
+        src: './primaya.png',
+        className: 'h-8 w-auto',
+        alt: 'Primaya',
+      });
+    },
+  },
   extensions: [],
   modes: [],
   customizationService: {},
