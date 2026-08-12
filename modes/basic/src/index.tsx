@@ -283,7 +283,7 @@ export const basicLayout = {
     leftPanels: [ohif.thumbnailList],
     leftPanelResizable: true,
     rightPanels: [ohif.expertise, cornerstone.segmentation, cornerstone.measurements],
-    rightPanelClosed: true,
+    rightPanelClosed: false,
     rightPanelResizable: true,
     viewports: [
       {

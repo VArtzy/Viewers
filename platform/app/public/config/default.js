@@ -2,7 +2,7 @@
 
 window.config = {
   name: 'config/default.js',
-  routerBasename: null,
+  routerBasename: '/ohif',
   whiteLabeling: {
     createLogoComponentFn: function (React) {
       return React.createElement('img', {
@@ -39,7 +39,7 @@ window.config = {
   // Supports two URL patterns:
   //   1. Path pattern: '/api/expertise/{AccessionNumber}' - GET request to constructed URL
   //   2. Fixed URL: '/api/expertise' - POST request with JSON body { AccessionNumber: "..." }
-  expertise_host: '/api/expertise/{AccessionNumber}',
+  expertise_host: '/api/expertise/{StudyUID}',
   // PACS Document server configuration (for serving PDF documents from PACS)
   pacs_document_host: '152.42.173.210',
   pacs_document_port: 8585,
