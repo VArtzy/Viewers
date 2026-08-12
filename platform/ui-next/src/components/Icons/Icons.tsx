@@ -58,6 +58,7 @@ import StatusWarning from './Sources/StatusWarning';
 import Tab4D from './Sources/Tab4D';
 import TabLinear from './Sources/TabLinear';
 import TabPatientInfo from './Sources/TabPatientInfo';
+import TabReport from './Sources/TabReport';
 import TabRoiThreshold from './Sources/TabRoiThreshold';
 import TabSegmentation from './Sources/TabSegmentation';
 import TabStudies from './Sources/TabStudies';
@@ -685,6 +686,7 @@ export const Icons = {
   'tab-linear': (props: IconProps) => TabLinear(props),
   'tab-4d': (props: IconProps) => Tab4D(props),
   'tab-patient-info': (props: IconProps) => TabPatientInfo(props),
+  'tab-report': (props: IconProps) => TabReport(props),
   'tab-roi-threshold': (props: IconProps) => TabRoiThreshold(props),
   'icon-mpr': (props: IconProps) => IconMPR(props),
   'power-off': (props: IconProps) => PowerOff(props),

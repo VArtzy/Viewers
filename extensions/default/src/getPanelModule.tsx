@@ -25,7 +25,7 @@ function getPanelModule({ commandsManager, extensionManager, servicesManager }) 
     },
     {
       name: 'expertise',
-      iconName: 'tab-patient-info',
+      iconName: 'tab-report',
       iconLabel: 'Expertise',
       label: 'Expertise',
       component: ExpertisePanel,
